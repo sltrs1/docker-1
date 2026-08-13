@@ -3,9 +3,13 @@
 
 ## Структура проекта
 my-nginx-site/ # корневой катлог
+
 my-nginx-site/Dockerfile # Инструкция для сборки образа
+
 my-nginx-site/README.md # Этот файл
+
 my-nginx-site/site/ # Каталог со статикой
+
 my-nginx-site/site/index.html # Отображаемая страница
 
 ## Комадны для работы
