@@ -16,6 +16,7 @@ my-nginx-site/site/index.html # Отображаемая страница
 
 ### 1. Сборка Docker-образа
 cd /path/to/Dockerfile
+
 docker build -t my-nginx .
 
 ### 2. Запуск контейнера
